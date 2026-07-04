@@ -81,9 +81,9 @@ The analysis explored survival rates based on:
 | -------------------- | -------------------: |
 | Model                |   CatBoostClassifier |
 | Cross-Validation     | 5-Fold Stratified CV |
-| Mean Accuracy        |           **82.04%** |
-| Best Fold Accuracy   |           **84.92%** |
-| Lowest Fold Accuracy |           **78.65%** |
+| Mean Accuracy        |           **82.27%** |
+| Best Fold Accuracy   |           **85.39%** |
+| Lowest Fold Accuracy |           **78.77%** |
 
 The results indicate that the model successfully captured important survival patterns in the Titanic dataset. Feature engineering played a significant role in improving predictive performance. Newly created features such as **Title**, **Deck**, **Age_Group**, **FamilySize**, and **IsAlone** provided additional information beyond the original variables, enabling the model to better understand relationships between passenger characteristics and survival outcomes.
 
