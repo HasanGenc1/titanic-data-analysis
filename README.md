@@ -75,4 +75,15 @@ The analysis explored survival rates based on:
 
 ## Results
 
-- The CatBoost model was evaluated using classification metrics and 5-fold cross-validation, demonstrating the effectiveness of feature engineering, data preprocessing, and gradient boosting for predicting passenger survival.
+- The final model was built using **CatBoostClassifier** and evaluated using **5-Fold Stratified Cross-Validation**. The model achieved a **mean cross-validation accuracy of 82.04%**, demonstrating good generalization performance across different data splits.
+
+| **Metric**           |            **Score** |
+| -------------------- | -------------------: |
+| Model                |   CatBoostClassifier |
+| Cross-Validation     | 5-Fold Stratified CV |
+| Mean Accuracy        |           **82.04%** |
+| Best Fold Accuracy   |           **84.92%** |
+| Lowest Fold Accuracy |           **78.65%** |
+
+The results indicate that the model successfully captured important survival patterns in the Titanic dataset. Feature engineering played a significant role in improving predictive performance. Newly created features such as **Title**, **Deck**, **Age_Group**, **FamilySize**, and **IsAlone** provided additional information beyond the original variables, enabling the model to better understand relationships between passenger characteristics and survival outcomes.
+
