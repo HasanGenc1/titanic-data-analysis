@@ -75,7 +75,7 @@ The analysis explored survival rates based on:
 
 ## Results
 
-- The final model was built using **CatBoostClassifier** and evaluated using **5-Fold Stratified Cross-Validation**. The model achieved a **mean cross-validation accuracy of 82.04%**, demonstrating good generalization performance across different data splits.
+- The final model was built using **CatBoostClassifier** and evaluated using **5-Fold Stratified Cross-Validation**. The model achieved a **mean cross-validation accuracy of 82.27%**, demonstrating good generalization performance across different data splits.
 
 | **Metric**           |            **Score** |
 | -------------------- | -------------------: |
